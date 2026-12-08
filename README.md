@@ -7,7 +7,7 @@ Naiwa Scholar 是面向论文整理、PDF 阅读和双语阅读的 Windows 桌�
 - [下载 Windows x64 安装包](https://github.com/loLollipop/naiwa-scholar-releases/releases/latest/download/Naiwa-Scholar-Windows-x64-Setup.exe)
 - [版本与更新说明](https://github.com/loLollipop/naiwa-scholar-releases/releases)
 - [SHA-256 校验值](https://github.com/loLollipop/naiwa-scholar-releases/releases/latest/download/SHA256SUMS.txt)
-- [0.16.4 完整对应源码](https://github.com/loLollipop/naiwa-scholar-releases/releases/download/v0.16.4/Naiwa-Scholar-0.16.4-Source.zip)
+- [0.16.5 完整对应源码](https://github.com/loLollipop/naiwa-scholar-releases/releases/download/v0.16.5/Naiwa-Scholar-0.16.5-Source.zip)
 
 当前提供 Windows x64 安装包。阅读模型、英文 OCR、PDFium、离线词典与 Agent 适配器随包提供。在线翻译和 AI 功能需要网络及用户自己的相应服务配置，免费提供软件不代表附赠第三方 API 额度。
 
